@@ -1,3 +1,7 @@
-CMI-STATUS|1|2026-10-26T11:44Z
+Mirai Cinema / C.MiraiItem status (edit this file to show a message in every world)
+msg|<cinema or all>|<level 1=notice 2=problem>|ja|en|ko|zh
+flag|cinema.unity_first|1   -> start with the Unity player instead of AVPro
+flag|cinema.timeout|40      -> wait longer before retrying
 flag|cinema.unity_first|0
 flag|cinema.timeout|25
+msg|cinema|2|現在 YouTube の動画が VRChat 全体で再生できません。VRChat の更新をお待ちください。|YouTube videos currently cannot be played anywhere in VRChat. Please wait for a VRChat update.|현재 VRChat 전체에서 YouTube 영상이 재생되지 않습니다. VRChat 업데이트를 기다려 주세요.|目前整个 VRChat 都无法播放 YouTube 视频。请等待 VRChat 更新。
